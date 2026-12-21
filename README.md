@@ -2,7 +2,7 @@
 
 ## 📌 About Me
 - 💻 Developer based in **Vienna**, studying **Software Engineering and Networked Systems** at Hochschule Burgenland
-- 🏗️ Professional experience in **CRM platform customization (ADITO)**, database migrations with **Liquibase** and **MariaDB**, REST APIs, and Git workflows across **Azure DevOps** and **GitLab**
+- 🏗️ Professional experience in **JavaScript**-based **CRM platform customization (ADITO)**, database migrations with **Liquibase** and **MariaDB**, REST APIs, and Git workflows across **Azure DevOps** and **GitLab**
 - 🎓 At university I build **Java / Spring Boot** microservices and **Angular** front ends
 - 🤖 Currently exploring **AI-assisted development** and **AI agents**
 - 🔍 **Open to new developer roles in Vienna**
@@ -29,7 +29,7 @@
 ## 🛠️ Languages & Tools
 
 > ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /></p>
 
 > ## Frontend
 <p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" alt="Angular" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /></p>
