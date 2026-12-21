@@ -1,5 +1,8 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Raja Abdulhadi</h1>
 
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Pixel-art banner: developer at a desk" width="100%" />
+<p align="center"><sub>Banner art by Kirokaze</sub></p>
+
 ## 📌 About Me
 - 💻 Developer based in **Vienna**, studying **Software Engineering and Networked Systems** at Hochschule Burgenland
 - 🏗️ Professional experience in **JavaScript**-based **CRM platform customization (ADITO)**, database migrations with **Liquibase** and **MariaDB**, REST APIs, and Git workflows across **Azure DevOps** and **GitLab**
